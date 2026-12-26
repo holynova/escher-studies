@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>不可能的空间 · Blender 短片三部曲</title>
+<meta name="description" content="三支受埃舍尔启发的 Blender 短片。看无尽阶梯、三重引力和镜中人如何从版画切换到白模、线框与分层拆解。">
+<meta property="og:title" content="不可能的空间 · Impossible Spaces">
+<meta property="og:image" content="https://escher.xiaosang.cc/posters/escher-ascent.jpg">
+<meta property="og:description" content="走进三个空间错觉，再看 Blender 模型如何拆开。">
+<link rel="canonical" href="https://escher.xiaosang.cc/">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="e01c9f78-4607-4e60-b01c-77c8190b12b4"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="icon.svg" width="34" height="32" alt="">IMPOSSIBLE SPACES</div>
+  <nav><button id="lang" aria-label="Switch to English">EN</button><a href="https://github.com/holynova/escher-studies">GitHub ↗</a></nav>
+</header>
+<main>
+  <section>
+    <div>
+      <h1 data-en="Impossible Spaces">不可能的空间</h1>
+      <p data-en="Three Blender films inspired by M. C. Escher. Each illusion comes apart in the last few seconds.">三支受埃舍尔启发的 Blender 短片。每支片尾，模型逐层拆开，揭开错觉。</p>
+    </div>
+    <button id="all"><i></i><span data-en="Play all">连播三部</span><time>00:45</time></button>
+  </section>
+  <div class="tools">
+    <b data-en="MODEL VIEWS">模型视图</b>
+    <div id="views" role="group" aria-label="模型视图" data-label="Model views">
+      <button aria-pressed="true" data-en="Print">版画</button>
+      <button aria-pressed="false" data-en="Clay">白模</button>
+      <button aria-pressed="false" data-en="Wireframe">线框</button>
+      <button aria-pressed="false" data-en="Exploded">拆解</button>
+    </div>
+  </div>
+  <div class="grid">
+    <a href="videos/escher-ascent.mp4" id="escher-ascent">
+      <div class="plate"><img src="posters/escher-ascent.jpg" alt=""></div>
+      <div class="caption"><em>01</em><h2 data-en="Endless Ascent">无尽阶梯</h2><time>00:15</time><strong><i></i></strong></div>
+      <p data-en="A staircase returns to its starting point with every step leading up.">沿着台阶一路向上，为什么会回到原点？</p>
+    </a>
+    <a href="videos/escher-gravities.mp4" id="escher-gravities">
+      <div class="plate"><img src="posters/escher-gravities.jpg" alt=""></div>
+      <div class="caption"><em>02</em><h2 data-en="Three Gravities">三重引力</h2><time>00:15</time><strong><i></i></strong></div>
+      <p data-en="Turn the room by 120° and a wall becomes the floor.">房间转过 120°，墙面变成了另一群人的地板。</p>
+    </a>
+    <a href="videos/escher-witness.mp4" id="escher-witness">
+      <div class="plate"><img src="posters/escher-witness.jpg" alt=""></div>
+      <div class="caption"><em>03</em><h2 data-en="The Witness">镜中人</h2><time>00:15</time><strong><i></i></strong></div>
+      <p data-en="A mirrored sphere holds the entire arcade, including its observer.">一颗镜面球，收下了整座回廊和看它的人。</p>
+    </a>
+  </div>
+</main>
+<footer><span>BLENDER &nbsp; / &nbsp; 24 FPS &nbsp; / &nbsp; 1080 × 1350</span><span>2026 &nbsp; · &nbsp; v1.0.0</span></footer>
+<dialog aria-labelledby="title">
+  <div class="bar"><span id="title"></span><button id="close" aria-label="关闭" data-label="Close">×</button></div>
+  <video controls playsinline muted preload="none"></video>
+  <div class="bar"><button id="prev" data-en="← Previous">← 上一部</button><span id="count"></span><button id="next" data-en="Next →">下一部 →</button></div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
